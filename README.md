@@ -15,14 +15,14 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
-git remote add origin https://stgit.dcs.gla.ac.uk/2689719m/ae2.git
+git remote add origin https://stgit.dcs.gla.ac.uk/xri-team-9/xri-ae2.git
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
-- [ ] [Set up project integrations](https://stgit.dcs.gla.ac.uk/2689719m/ae2/-/settings/integrations)
+- [ ] [Set up project integrations](https://stgit.dcs.gla.ac.uk/xri-team-9/xri-ae2/-/settings/integrations)
 
 ## Collaborate with your team
 
