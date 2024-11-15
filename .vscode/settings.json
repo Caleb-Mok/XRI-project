@@ -51,5 +51,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "AE2 Escape.sln"
+    "dotnet.defaultSolution": "xri-ae2.sln"
 }
