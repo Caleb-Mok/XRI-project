@@ -147,3 +147,10 @@ fabric.properties
 
 # Android studio 3.1+ serialized cache file
 .idea/caches/build_file_checksums.ser
+
+# Unity Burst Compiler AOT settings (optional, if not shared)
+ProjectSettings/BurstAotSettings_*.json
+
+# Unity build backup folders
+build1_BackUpThisFolder_ButDontShipItWithYourGame/
+
