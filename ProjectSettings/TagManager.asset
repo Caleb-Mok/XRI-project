@@ -3,7 +3,14 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Destroyer
+  - Anchor
+  - CorrectBlock
+  - BluePlatform
+  - YellowPlatform
+  - GreenPlatform
+  - RedPlatform
   layers:
   - Default
   - TransparentFX

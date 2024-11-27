@@ -2067,7 +2067,7 @@ GameObject:
   - component: {fileID: 575712855}
   - component: {fileID: 575712854}
   m_Layer: 0
-  m_Name: Decoy8 (1)
+  m_Name: BlockX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2154,7 +2154,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.83, y: 0.43, z: 2.49}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_LocalScale: {x: 0.3, y: 0.3, z: 0.3}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -8693,6 +8693,7 @@ SceneRoots:
   - {fileID: 551941235}
   - {fileID: 1608174287}
   - {fileID: 840653526}
+  - {fileID: 575712853}
   - {fileID: 1598120093}
   - {fileID: 1128697682}
   - {fileID: 1354501660}
@@ -8701,7 +8702,6 @@ SceneRoots:
   - {fileID: 1421404727}
   - {fileID: 1689850516}
   - {fileID: 768891750}
-  - {fileID: 575712853}
   - {fileID: 670538039}
   - {fileID: 1828628142}
   - {fileID: 830802226}
