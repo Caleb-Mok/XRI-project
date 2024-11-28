@@ -3,7 +3,16 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Projectile
+  - Anchor
+  - Flame
+  - Water
+  - Destroyer
+  - Yellow
+  - Red
+  - Green
+  - Blue
   layers:
   - Default
   - TransparentFX
