@@ -77,7 +77,7 @@ public class SafeController : MonoBehaviour
     
     private void SetupButtonInteractions()
     {   
-        Debug.Log("Setting up button interactions...");
+        // Debug.Log("Setting up button interactions...");
         // Assign the OnUpButtonPressed event to each "Up" button
         for (int i = 0; i < upButtons.Length; i++)
         {
