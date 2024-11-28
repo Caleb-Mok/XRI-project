@@ -13,6 +13,9 @@ public class SafeController : MonoBehaviour
 
     public GameObject safe;
 
+    public AudioSource openSound;
+    private bool openSoundPlayed = false;
+
     private int[] numbers = {0,0,0,0}; 
 
     private int[] pin = {8,1,3,4};
@@ -31,6 +34,10 @@ public class SafeController : MonoBehaviour
     private void Update(){
         if (IsPinCorrect())
         {
+            if (!openSoundPlayed){
+                openSound.Play();
+                openSoundPlayed = true;
+            }
             safe.SetActive(false); // Hide the safe
             yellowKey.SetActive(true); // Show the yellow key
         }
