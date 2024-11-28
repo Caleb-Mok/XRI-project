@@ -67,17 +67,22 @@ using TMPro; // Ensure TextMeshPro is used for updating text displays
 
 public class SafeController : MonoBehaviour
 {
-    [Header("Displays")]
+    
     public GameObject[] displays; // The number displays on the safe (TextMeshPro)
 
-    [Header("Buttons")]
     public GameObject[] upButtons; // The "Up" buttons
-    public GameObject[] downButtons; // The "Down" buttons
+
+    public GameObject yellowKey;
+
+    public GameObject safe;
 
     private int[] numbers; // Stores the current values of each display
 
+    private int[] pin = {1,0,0,0};
+
     private void Start()
     {
+        yellowKey.SetActive(false);
         // Initialize the numbers array
         numbers = new int[displays.Length];
         for (int i = 0; i < numbers.Length; i++)
@@ -90,6 +95,15 @@ public class SafeController : MonoBehaviour
 
         // Assign interactions to buttons
         SetupButtonInteractions();
+    }
+
+    private void Update(){
+        if (numbers==pin){
+            safe.SetActive(false);
+            yellowKey.SetActive(true);
+        }
+        
+
     }
 
     private void UpdateDisplays()
@@ -116,17 +130,7 @@ public class SafeController : MonoBehaviour
         }
     }
 
-    public void OnDownButtonPressed(int index)
-    {
-        // Decrease the number at the specified index and update displays
-        if (index >= 0 && index < numbers.Length)
-        {
-            numbers[index]--;
-            UpdateDisplays();
-            Debug.Log($"Down Button {index} Pressed. New Value: {numbers[index]}");
-        }
-    }
-
+    
     private void SetupButtonInteractions()
     {   
         Debug.Log("Setting up button interactions...");
@@ -144,18 +148,5 @@ public class SafeController : MonoBehaviour
             }
         }
 
-        // Assign the OnDownButtonPressed event to each "Down" button
-        for (int i = 0; i < downButtons.Length; i++)
-        {
-            UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable downInteractable = downButtons[i].GetComponent<UnityEngine.XR.Interaction.Toolkit.Interactables.XRSimpleInteractable>();
-            if (downInteractable != null)
-            {
-                Debug.Log($"Adding listener to down button {i} ...");
-                // Add a listener to trigger OnDownButtonPressed when the button is selected
-                int index = i; // Capture the loop variable to avoid closure issues
-                downInteractable.hoverEntered.AddListener((interaction) => Debug.Log($"Hover detected on Down Button {index}"));
-                downInteractable.selectEntered.AddListener((interaction) => OnDownButtonPressed(index));
-            }
-        }
     }
 }
