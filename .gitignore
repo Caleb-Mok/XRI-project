@@ -154,3 +154,4 @@ ProjectSettings/BurstAotSettings_*.json
 # Unity build backup folders
 build1_BackUpThisFolder_ButDontShipItWithYourGame/
 
+.vsconfig
