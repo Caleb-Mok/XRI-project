@@ -14,7 +14,7 @@ public class SafeController : MonoBehaviour
     public GameObject safe;
 
     public AudioSource openSound;
-    private bool openSoundPlayed = false;
+    private bool openSoundPlayed;
 
     private int[] numbers = {0,0,0,0}; 
 
@@ -22,6 +22,7 @@ public class SafeController : MonoBehaviour
 
     private void Start()
     {
+        openSoundPlayed = false;
         yellowKey.SetActive(false);
         
         // Update the displays at the start
