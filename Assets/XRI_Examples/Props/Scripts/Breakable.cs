@@ -14,6 +14,8 @@ namespace UnityEngine.XR.Content.Interaction
         [Tooltip("The 'broken' version of this object.")]
         GameObject m_BrokenVersion;
 
+        public GameObject redKey;
+
         [SerializeField]
         [Tooltip("The tag a collider must have to cause this object to break.")]
         string m_ColliderTag = "Destroyer";
@@ -40,6 +42,7 @@ namespace UnityEngine.XR.Content.Interaction
             {
                 m_Destroyed = true;
                 var brokenVersion = Instantiate(m_BrokenVersion, transform.position, transform.rotation);
+                redKey.SetActive(true);
                 m_OnBreak.Invoke(collision.gameObject, brokenVersion);
                 Destroy(gameObject);
             }
