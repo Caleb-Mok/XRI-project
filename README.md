@@ -1,6 +1,25 @@
 # AE2
 
+# Git commands
 
+To check stuff
+git status
+git branch
+
+Make new local branch and commit to non-existing remote branch
+git pull
+git branch branchname
+git checkout branchname
+... Do work ....
+git add .
+git commit -m "commit msg"
+git push --set-upstream origin branchname
+
+To delete local branch and local remote branch after merging in both local and gitlab
+git checkout main
+git merge branchname
+git branch -d branchname
+git branch -d --remote origin/branchname
 
 ## Getting started
 
