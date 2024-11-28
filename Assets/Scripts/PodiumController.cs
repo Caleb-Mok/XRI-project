@@ -38,7 +38,6 @@ public class PodiumController : MonoBehaviour
     {
 
         if (isRed & isGreen & isBlue & isYellow){
-            Debug.Log("You Win!!");
             hasWon = true;
             winText.SetActive(true);
     

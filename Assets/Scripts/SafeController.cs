@@ -15,7 +15,7 @@ public class SafeController : MonoBehaviour
 
     private int[] numbers = {0,0,0,0}; 
 
-    private int[] pin = {2,6,3,1};
+    private int[] pin = {8,1,3,4};
 
     private void Start()
     {
