@@ -13,6 +13,8 @@ TagManager:
   - Red
   - Green
   - Blue
+  - Presser
+  - Button
   layers:
   - Default
   - TransparentFX
