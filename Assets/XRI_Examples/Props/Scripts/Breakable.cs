@@ -15,6 +15,7 @@ namespace UnityEngine.XR.Content.Interaction
         GameObject m_BrokenVersion;
 
         public GameObject redKey;
+        public AudioSource breakSound;
 
         [SerializeField]
         [Tooltip("The tag a collider must have to cause this object to break.")]
@@ -40,7 +41,9 @@ namespace UnityEngine.XR.Content.Interaction
 
             if (collision.gameObject.tag.Equals(m_ColliderTag, System.StringComparison.InvariantCultureIgnoreCase))
             {
+                
                 m_Destroyed = true;
+                breakSound.Play();
                 var brokenVersion = Instantiate(m_BrokenVersion, transform.position, transform.rotation);
                 redKey.SetActive(true);
                 m_OnBreak.Invoke(collision.gameObject, brokenVersion);
