@@ -13,12 +13,16 @@ public class SafeController : MonoBehaviour
 
     public GameObject safe;
 
+    public AudioSource openSound;
+    private bool openSoundPlayed;
+
     private int[] numbers = {0,0,0,0}; 
 
-    private int[] pin = {2,6,3,1};
+    private int[] pin = {8,1,3,4};
 
     private void Start()
     {
+        openSoundPlayed = false;
         yellowKey.SetActive(false);
         
         // Update the displays at the start
@@ -31,6 +35,10 @@ public class SafeController : MonoBehaviour
     private void Update(){
         if (IsPinCorrect())
         {
+            if (!openSoundPlayed){
+                openSound.Play();
+                openSoundPlayed = true;
+            }
             safe.SetActive(false); // Hide the safe
             yellowKey.SetActive(true); // Show the yellow key
         }
@@ -77,7 +85,7 @@ public class SafeController : MonoBehaviour
     
     private void SetupButtonInteractions()
     {   
-        Debug.Log("Setting up button interactions...");
+        // Debug.Log("Setting up button interactions...");
         // Assign the OnUpButtonPressed event to each "Up" button
         for (int i = 0; i < upButtons.Length; i++)
         {
