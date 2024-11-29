@@ -14,6 +14,7 @@ public class SafeController : MonoBehaviour
     public GameObject safe;
 
     public AudioSource openSound;
+    public AudioSource buttonSound;
     private bool openSoundPlayed;
 
     private int[] numbers = {0,0,0,0}; 
@@ -70,6 +71,7 @@ public class SafeController : MonoBehaviour
         // Increase the number at the specified index and update displays
         if (index >= 0 && index < numbers.Length)
         {
+            buttonSound.Play();
             if (numbers[index] < 9){
                 numbers[index]++;
             }
